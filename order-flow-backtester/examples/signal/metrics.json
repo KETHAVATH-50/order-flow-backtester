@@ -1,0 +1,59 @@
+{
+  "source": "signal.csv",
+  "rows": 12000,
+  "horizon": 5,
+  "lag": 1,
+  "fee_per_side": 0.02,
+  "split_counts": [
+    7194,
+    2394,
+    2394
+  ],
+  "train_up_rate": 0.4070058381984987,
+  "validation_threshold": 0.52,
+  "logistic": {
+    "accuracy": 0.6996658312447787,
+    "brier": 0.19656285284492037
+  },
+  "baseline": {
+    "accuracy": 0.601921470342523,
+    "brier": 0.23969171072100484
+  },
+  "selected": {
+    "trades": 397,
+    "gross_ticks": 55,
+    "net_ticks": 39.12000000000023,
+    "closed_drawdown": 63.72
+  },
+  "fixed_055": {
+    "trades": 390,
+    "gross_ticks": 49,
+    "net_ticks": 33.400000000000254,
+    "closed_drawdown": 94.87999999999992
+  },
+  "features": [
+    "queue_imbalance",
+    "normalized_ofi",
+    "spread",
+    "previous_mid_change"
+  ],
+  "means": [
+    0.021163274129264678,
+    0.02109011936890849,
+    2.206839032527106,
+    0.04392549346677787
+  ],
+  "scales": [
+    0.39734452796637626,
+    0.9887699622491519,
+    0.6090120521610903,
+    1.999517579573558
+  ],
+  "intercept_and_weights": [
+    -0.4711801608189765,
+    0.910095815387881,
+    0.05058360410215471,
+    -0.018045371196114178,
+    0.06975851460050159
+  ]
+}
